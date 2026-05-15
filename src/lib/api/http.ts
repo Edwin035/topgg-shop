@@ -1,6 +1,6 @@
 export const API_URL =
   import.meta.env.VITE_API_URL?.replace(/\/$/, "") ||
-  "http://localhost:3000/api";
+  "https://hypes.up.railway.app/api";
 
 export const STORE_TOKEN_KEY = "toplevel_access_token";
 
